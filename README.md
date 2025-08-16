@@ -41,9 +41,10 @@ http://localhost:3000
 1.git init 
 2.git add .
 3.git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/peterjuice29-prog/my-first-chatbot.git
-git push -u origin main
+
+4.git branch -M main
+5.git remote add origin https://github.com/peterjuice29-prog/my-first-chatbot.git
+6.git push -u origin main
 
 
 1.$分支-點1按鈕
